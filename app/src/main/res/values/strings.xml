@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LockIn</string>
+    <string name="notification_channel_reminders">Task Reminders</string>
+    <string name="notification_channel_alarms">Focus Alarms &amp; Timers</string>
+    <string name="notification_channel_monitor">App Protection Monitor</string>
+    <string name="notification_listener_label">LockIn Notification Blocker</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_snooze">Snooze 5 min</string>
+    <string name="action_stop_alarm">Stop</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_tasks">Tasks</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_clock">Clock</string>
+    <string name="tab_modes">Modes</string>
+    <string name="cd_focus_hero">Focus rhythm artwork</string>
+    <string name="cd_strict_shield">Strict mode shield</string>
+</resources>

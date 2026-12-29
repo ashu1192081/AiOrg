@@ -1,0 +1,6 @@
+{
+  "name": "LockIn",
+  "description": "Gen Z focus app to lock in: daily & monthly tasks with clapping applause, priority scheduling, app & notification blocking with custom time windows, alarms, timers, and Normal or Strict Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
